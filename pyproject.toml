@@ -1,0 +1,41 @@
+[project]
+name = "profile-ai"
+version = "0.1.0"
+description = "Profile Agent AI project"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic",
+    "autogen-agentchat",
+    "autogen-ext",
+    "bs4",
+    "dotenv",
+    "gradio",
+    "httpx",
+    "ipywidgets",
+    "langchain-anthropic",
+    "langchain-community",
+    "langchain-experimental",
+    "langchain-openai",
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "langsmith",
+    "lxml",
+    "mcp",
+    "mcp-server-fetch",
+    "openai",
+    "openai-agents",
+    "playwright",
+    "plotly",
+    "polygon-api-client",
+    "psutil",
+    "pypdf",
+    "pypdf2",
+    "python-dotenv",
+    "requests",
+    "semantic-kernel",
+    "sendgrid",
+    "setuptools",
+    "smithery",
+    "speedtest-cli",
+    "wikipedia",
+]
