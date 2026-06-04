@@ -1,6 +1,6 @@
 # Profile.ai
 
-An AI-powered personal profile chatbot that answers questions about your career, background, and experience. Built with Gradio and powered by DeepSeek, it acts as your professional representative—engaging visitors, answering career-related questions, and capturing leads via email.
+An AI-powered personal profile chatbot that answers questions about your career, background, and experience. Built with Gradio and powered by DeepSeek, it acts as your professional representative; engaging visitors, answering career-related questions, and capturing leads via email.
 
 ## Features
 
